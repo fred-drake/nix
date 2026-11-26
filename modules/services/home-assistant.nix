@@ -41,9 +41,38 @@
     scene: !include scenes.yaml
   '';
 
+  initialHttpStorage = pkgs.writeText "homeassistant-http.json" (builtins.toJSON {
+    version = 3;
+    minor_version = 1;
+    key = "http";
+    data = {
+      stable = {
+        server_port = port;
+        use_x_forwarded_for = true;
+        trusted_proxies = [
+          "127.0.0.1/32"
+          "::1/128"
+        ];
+        cors_allowed_origins = [
+          "https://cast.home-assistant.io"
+        ];
+        login_attempts_threshold = -1;
+        ip_ban_enabled = true;
+        ssl_profile = "intermediate_v6";
+        use_x_frame_options = true;
+        created_at = "2026-01-01T00:00:00+00:00";
+        error = null;
+        error_message = null;
+      };
+      pending = null;
+      yaml_migration_done = true;
+    };
+  });
+
   bootstrapScript = pkgs.writeShellScript "homeassistant-bootstrap" ''
     set -euo pipefail
     ${pkgs.coreutils}/bin/install -d -m 0750 ${dataDir}
+    ${pkgs.coreutils}/bin/install -d -m 0755 ${dataDir}/.storage
     ${pkgs.coreutils}/bin/install -d -m 0755 ${dataDir}/custom_components
 
     if [ ! -f ${dataDir}/configuration.yaml ]; then
@@ -56,6 +85,23 @@
     done
     if [ ! -f ${dataDir}/scripts.yaml ]; then
       printf '{}\n' > ${dataDir}/scripts.yaml
+    fi
+
+    # Home Assistant 2026.11+ stores HTTP settings in .storage/http with a
+    # 5-minute "pending -> stable" confirmation rollback that reverts
+    # configuration.yaml's `http:` settings if unconfirmed in the UI. Ensure the
+    # reverse-proxy settings are marked stable directly in .storage/http.
+    if [ ! -f ${dataDir}/.storage/http ]; then
+      ${pkgs.coreutils}/bin/install -m 0600 ${initialHttpStorage} ${dataDir}/.storage/http
+    else
+      ${pkgs.jq}/bin/jq '
+        .data.stable.use_x_forwarded_for = true
+        | .data.stable.trusted_proxies = ["127.0.0.1/32", "::1/128"]
+        | .data.pending = null
+        | .data.yaml_migration_done = true
+      ' ${dataDir}/.storage/http > ${dataDir}/.storage/http.tmp
+      ${pkgs.coreutils}/bin/mv ${dataDir}/.storage/http.tmp ${dataDir}/.storage/http
+      ${pkgs.coreutils}/bin/chmod 0600 ${dataDir}/.storage/http
     fi
 
     # Install/refresh the declarative ha-vivint custom component from repos-src.
@@ -96,6 +142,8 @@ in {
       };
       extraOptions = [
         "--network=host"
+        "--cap-add=NET_ADMIN"
+        "--cap-add=NET_RAW"
       ];
     };
   };
