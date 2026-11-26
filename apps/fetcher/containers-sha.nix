@@ -103,6 +103,11 @@ _: {
         "linux/amd64" = "ghcr.io/fred-drake/gitea-check-service@sha256:316b4a5023dc1285ce7f4be6d4b67fd5f289dfe3f0bf36c549dc485b9522da2a";
       };
     };
+    "home-assistant/home-assistant" = {
+      "stable" = {
+        "linux/amd64" = "ghcr.io/home-assistant/home-assistant@sha256:fbbd521bd989893b6c350877d17e1eb1126b6a1bfb715c28e6945f1c82ae0093";
+      };
+    };
     "linuxserver/bazarr" = {
       "latest" = {
         "linux/amd64" = "ghcr.io/linuxserver/bazarr@sha256:03e59229ea021c0e8b151b106edc762d2c7b1f50106b888eaeb887e87600ce29";

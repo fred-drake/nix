@@ -185,3 +185,8 @@ repository = "docker.io"
 name = "glanceapp/glance"
 tag = "latest"
 architectures = ["linux/amd64"]
+[[containers]]
+repository = "ghcr.io"
+name = "home-assistant/home-assistant"
+tag = "stable"
+architectures = ["linux/amd64"]

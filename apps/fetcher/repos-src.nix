@@ -79,4 +79,10 @@
     rev = "69d9413342acbecd1f6ab748300337418ec8ac6d";
     hash = "sha256-Yv/Kc7L7o1Qg0U4ZnmWM5KRr1de463Gn6+lC4KcJ9lc=";
   };
+  "ha-vivint-src" = pkgs.fetchFromGitHub {
+    owner = "natekspencer";
+    repo = "ha-vivint";
+    rev = "c6fbe17489e299c6997c2e20aa6dc5f808db1b5c";
+    hash = "sha256-hPDG3QDGjFoXDJMgs0oYA6tQsdJgLISraAcB/G4izfY=";
+  };
 }

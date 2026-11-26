@@ -41,3 +41,6 @@ url = "https://github.com/edxeth/pi-subagents"
 name = "actual-mcp-src"
 url = "https://github.com/s-stefanov/actual-mcp"
 rev = "69d9413342acbecd1f6ab748300337418ec8ac6d"
+[[repos]]
+name = "ha-vivint-src"
+url = "https://github.com/natekspencer/ha-vivint"
