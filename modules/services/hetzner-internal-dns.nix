@@ -19,6 +19,7 @@ in {
         (address "anton" "192.168.8.3")
         (address "glance" "192.168.8.2")
         (address "gnomeregan" "192.168.8.2")
+        (address "homeassistant" "192.168.8.2")
         (address "ironforge" "10.1.1.3")
         (address "jellyfin" "10.1.1.3")
         (address "seerr" "10.1.1.3")
