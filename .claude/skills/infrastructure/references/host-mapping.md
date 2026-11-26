@@ -18,7 +18,7 @@ host switch and requires the expected status before advancing.
 
 | Hostname | Type | Deploy User | SSH Port | Purpose |
 |----------|------|-------------|----------|---------|
-| gnomeregan | Home LAN x86_64 box (Wi-Fi) | fdrake (sudo) | 22 | Borg backups, glance dashboard, personal automation jobs (process-daily, archive-email) under fdrake's systemd-user timers |
+| gnomeregan | Home LAN x86_64 box (Wi-Fi) | fdrake (sudo) | 22 | Borg backups, glance dashboard, Home Assistant, personal automation jobs (process-daily, archive-email) under fdrake's systemd-user timers |
 
 Gnomeregan is unusual: it tracks `nixpkgs-unstable` (via `meta.nodeNixpkgs.gnomeregan` in `colmena/default.nix`) and runs the full workstation home-manager feature stack for user `fdrake`, including claude-code and the SOPS-managed MCP configs. See `gnomeregan.md` for setup quirks and recovery procedure.
 
@@ -91,7 +91,8 @@ No web endpoints. Health = the colmena switch verified active over ssh.
 
 | URL | Service | Expect |
 |-----|---------|--------|
-| http://gnomeregan.internal.freddrake.com:8084/ | glance dashboard (plain HTTP, no TLS on this host) | 2xx |
+| https://glance.internal.freddrake.com/ | glance dashboard | 2xx |
+| https://homeassistant.internal.freddrake.com/ | Home Assistant | 2xx |
 
 ### headscale ("gateway")
 

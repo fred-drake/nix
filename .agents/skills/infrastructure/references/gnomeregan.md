@@ -1,6 +1,6 @@
 # Gnomeregan
 
-Personal LAN NixOS box (home Wi-Fi, x86_64). Hosts always-on automation that used to live on the now-sunsetted mac-studio: borg backups against the Hetzner storage box, the glance dashboard, and personal Claude-driven jobs (`process-daily`, `archive-email`) under fdrake's systemd-user timers with linger enabled.
+Personal LAN NixOS box (home Wi-Fi, x86_64). Hosts always-on automation that used to live on the now-sunsetted mac-studio: borg backups against the Hetzner storage box, the glance dashboard, Home Assistant (with the Vivint integration), and personal Claude-driven jobs (`process-daily`, `archive-email`) under fdrake's systemd-user timers with linger enabled.
 
 It's deliberately different from the Hetzner servers, so don't assume the hetzner-common pattern applies here.
 
@@ -167,5 +167,6 @@ Or run `colmena apply --on gnomeregan --impure` directly (which pushes the built
 | Per-host HM (systemd user services) | `modules/home-manager/host/gnomeregan.nix` |
 | Backups | `modules/services/borg-backup.nix` |
 | Dashboard | `modules/services/glance-dashboard.nix` |
+| Home Assistant | `modules/services/home-assistant.nix` |
 | Sops rules for gnomeregan | `nix-secrets/.sops.yaml` (3-recipient rules) |
 | Host key backup | `nix-secrets/secrets/host/gnomeregan/ssh_host_ed25519_key.sops` |

@@ -93,7 +93,7 @@ After an ad-hoc apply, verify the host's web endpoints from the tables in
 
 | Host | Type | Services |
 |------|------|----------|
-| gnomeregan | Home LAN x86_64 box (Wi-Fi) | Borg backups, glance dashboard, personal automation jobs (process-daily, archive-email) under fdrake's systemd-user timers. Runs full workstation home-manager stack. See `references/gnomeregan.md`. |
+| gnomeregan | Home LAN x86_64 box (Wi-Fi) | Borg backups, glance dashboard, Home Assistant, personal automation jobs (process-daily, archive-email) under fdrake's systemd-user timers. Runs full workstation home-manager stack. See `references/gnomeregan.md`. |
 
 ### WSL Hosts (Colmena-managed, nixos user with sudo)
 
