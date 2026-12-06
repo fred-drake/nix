@@ -19,7 +19,7 @@ in
     inherit src;
 
     # Updated with the generated lockfile by update-codex-acp.sh.
-    npmDepsHash = "sha256-Da0Dg/GF4s8tlgvUgvBNLM8+AWUQSOf15xZEjtwtB7k=";
+    npmDepsHash = "sha256-lelwQKkn1SPunTJIV5cURufTdMQQKAUyNNNokQSN4Tw=";
 
     dontNpmBuild = true;
 

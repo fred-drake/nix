@@ -5,7 +5,7 @@ _: {
   "docker.gitea.com" = {
     "act_runner" = {
       "latest" = {
-        "linux/amd64" = "docker.gitea.com/act_runner@sha256:025669bce6dd0f722d141276ffcb3e7b39cc389e7e2df7b6801c94cb3c1e6c75";
+        "linux/amd64" = "docker.gitea.com/act_runner@sha256:1c5cb0c235035816518a287166b6d8303813d234c9deeaff1f28f5324a850279";
       };
     };
     "gitea" = {
@@ -17,12 +17,12 @@ _: {
   "docker.io" = {
     "actualbudget/actual-server" = {
       "latest" = {
-        "linux/amd64" = "docker.io/actualbudget/actual-server@sha256:c56adb686c5b72d755a4958905a27212edc6be27d065ebe3cb470c95c552df89";
+        "linux/amd64" = "docker.io/actualbudget/actual-server@sha256:01c6e43e806705c96289b46b8ce91cfc1536766585483d4240517906dea5a366";
       };
     };
     "amruthpillai/reactive-resume" = {
       "latest" = {
-        "linux/amd64" = "docker.io/amruthpillai/reactive-resume@sha256:d8b5fd6dfaa01d313b59c006ffdbd22d67c0fb11c7a9ef3cadf2aef45cac3838";
+        "linux/amd64" = "docker.io/amruthpillai/reactive-resume@sha256:dc76863c40de140b2df04b87c6cfe1572bde6ad08b3f1da84ecd8ef172c84276";
       };
     };
     "apache/tika" = {
@@ -37,7 +37,7 @@ _: {
     };
     "clusterzx/paperless-ai" = {
       "latest" = {
-        "linux/amd64" = "docker.io/clusterzx/paperless-ai@sha256:6a4b28dcd034eed0bb1c3741f9bfe99b3cc7fb6565f5c2520dd81faf6f5646ed";
+        "linux/amd64" = "docker.io/clusterzx/paperless-ai@sha256:761ff232b5bfa5591a2eb6814efe54c5fe866062e67cc2543df60361449dffb2";
       };
     };
     "filebrowser/filebrowser" = {
@@ -52,12 +52,12 @@ _: {
     };
     "gotenberg/gotenberg" = {
       "latest" = {
-        "linux/amd64" = "docker.io/gotenberg/gotenberg@sha256:e16a9ca42a9807c765efe02fe7c6f65cd64b9f73c57365586b29748305d4cc74";
+        "linux/amd64" = "docker.io/gotenberg/gotenberg@sha256:4b354543810edcedfd903752cd72b8d4697006646fffa913b20cd416a18e6913";
       };
     };
     "library/redis" = {
       "latest" = {
-        "linux/amd64" = "docker.io/library/redis@sha256:29f0fcb48d8fe958e80767ca3f92d30aae798f940f257764620be3eec1b2fce5";
+        "linux/amd64" = "docker.io/library/redis@sha256:fb203e9d513a16f6ac069fe15b907afefd760ce513aaf7371171d148be0ebc82";
       };
     };
     "livekit/egress" = {
@@ -67,7 +67,7 @@ _: {
     };
     "nousresearch/hermes-agent" = {
       "latest" = {
-        "linux/amd64" = "docker.io/nousresearch/hermes-agent@sha256:41468459379a943cf0a25a55589e230d244bd9f95b83cff5eca789470c892fac";
+        "linux/amd64" = "docker.io/nousresearch/hermes-agent@sha256:1baa7699ef3578af3292b740558f413459adb486b546192367da782877e7d547";
       };
     };
     "postgres" = {
@@ -105,47 +105,47 @@ _: {
     };
     "home-assistant/home-assistant" = {
       "stable" = {
-        "linux/amd64" = "ghcr.io/home-assistant/home-assistant@sha256:fbbd521bd989893b6c350877d17e1eb1126b6a1bfb715c28e6945f1c82ae0093";
+        "linux/amd64" = "ghcr.io/home-assistant/home-assistant@sha256:6bdeff76dcd53d628418b33bc58864c21cf908bedafdec045de0e9802fd431d1";
       };
     };
     "linuxserver/bazarr" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/bazarr@sha256:03e59229ea021c0e8b151b106edc762d2c7b1f50106b888eaeb887e87600ce29";
+        "linux/amd64" = "ghcr.io/linuxserver/bazarr@sha256:84298381bfde2bdae58fd8f9bf70af7852425fc6c61231729ffbc5e0cf96c571";
       };
     };
     "linuxserver/calibre-web" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/calibre-web@sha256:cbec28e41282dbf89f390e0bba56b8744f00ebcb05e365d15a1b605a7a35fd3b";
+        "linux/amd64" = "ghcr.io/linuxserver/calibre-web@sha256:0398826b8538e7dd2d3e63b092ed39f0e93029a3a472feb95e89ecd171417bdb";
       };
     };
     "linuxserver/jellyfin" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/jellyfin@sha256:c7c0fcaf0a9b2360211750efbdc9601edb3754d6a6efd2a575e76f8fb19ce778";
+        "linux/amd64" = "ghcr.io/linuxserver/jellyfin@sha256:1c52906d4bfe22eb3060555582b9a8dd0caff5f449b05ed59440603d3c3f9351";
       };
     };
     "linuxserver/lidarr" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/lidarr@sha256:dbece386c6cf33ce27eb6f517d5c476f5495de3731439189357e3576562d3ed5";
+        "linux/amd64" = "ghcr.io/linuxserver/lidarr@sha256:f5b694074c3b3bcd2ee5a51c862075b5f287430ee48eb4b82fe637e07708af2d";
       };
     };
     "linuxserver/prowlarr" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/prowlarr@sha256:39f07a8b9d1368ca4bb15c5bcc38e2eca0a7690784d2bbe6595bf4ecb5538b03";
+        "linux/amd64" = "ghcr.io/linuxserver/prowlarr@sha256:d79a4a6172a81ea74ddbca6d2fb9206511a3824d44b22d411b802df2570d1181";
       };
     };
     "linuxserver/radarr" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/radarr@sha256:ff1b1f21a200e19f52017bd1544031143715b1ab262b823a9dcb916a71da0956";
+        "linux/amd64" = "ghcr.io/linuxserver/radarr@sha256:ee90f529885fa42b7d5a7f5b75816b01f9c39c8a9061fef9ab4f4e611a2964d1";
       };
     };
     "linuxserver/sabnzbd" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/sabnzbd@sha256:c46ec8a14951073d8fd02609a377c4bcd7a090f91ff8913f387b1ee083b8e8df";
+        "linux/amd64" = "ghcr.io/linuxserver/sabnzbd@sha256:f7e23e00fe66ddd310043a3facbefce4cb63e2b52f12f57e6e5ca4fcf7c6d27f";
       };
     };
     "linuxserver/sonarr" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/linuxserver/sonarr@sha256:69babc7d9e4cdc82aa8f84a37101c9e26a3f37ffcf83b0f8e9786d082f77cc0d";
+        "linux/amd64" = "ghcr.io/linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf";
       };
     };
     "paperless-ngx/paperless-ngx" = {
@@ -165,7 +165,7 @@ _: {
     };
     "twin/gatus" = {
       "latest" = {
-        "linux/amd64" = "ghcr.io/twin/gatus@sha256:dc688e587dd35ecec829b364d97b64cc0bc88ad8e575f39964a4d08977e577e7";
+        "linux/amd64" = "ghcr.io/twin/gatus@sha256:3eb7d7c4427d8f6f72caff7f2861458bb3d1ae903f07acd1c1817ec1c54513dc";
       };
     };
   };

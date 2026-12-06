@@ -52,8 +52,8 @@
   "vicinae-src" = pkgs.fetchFromGitHub {
     owner = "vicinaehq";
     repo = "vicinae";
-    rev = "e1cdf596d8bfa140eaf5c1992a25a80f185e99f6";
-    hash = "sha256-/0brhNRZe9pndO/njG4yMUG0rbtOpAdW4kg1PgcpuiY=";
+    rev = "ff0a1db48bb809abc696432a4f052da7a1a8ddb7";
+    hash = "sha256-m3Bi+rk2IS0zSBxDXeLNTumaYJKDU7aPNL3ab3TPiWc=";
   };
   "spotifatius-src" = pkgs.fetchFromGitHub {
     owner = "AndreasBackx";
@@ -64,8 +64,8 @@
   "herdr-src" = pkgs.fetchFromGitHub {
     owner = "ogulcancelik";
     repo = "herdr";
-    rev = "e8d7d9705a7a2c89cef4dd42079379f05685af87";
-    hash = "sha256-x+DOzoMhorpWTf8yN29g2P6Ha+oSGbaZdV7soxdSmaY=";
+    rev = "fc0f99a5c54e40e60270c4f91c20ebaef03bb924";
+    hash = "sha256-dr4HB98TW5aa687eXU54VY8L8DhXFQRMNlbAT5WOoP0=";
   };
   "pi-subagents-src" = pkgs.fetchFromGitHub {
     owner = "edxeth";
@@ -82,7 +82,7 @@
   "ha-vivint-src" = pkgs.fetchFromGitHub {
     owner = "natekspencer";
     repo = "ha-vivint";
-    rev = "c6fbe17489e299c6997c2e20aa6dc5f808db1b5c";
-    hash = "sha256-hPDG3QDGjFoXDJMgs0oYA6tQsdJgLISraAcB/G4izfY=";
+    rev = "35aacbade2ef5dc92143475e3a828642d6c9e6ba";
+    hash = "sha256-6lkbDiY3xl95jQHrerz87tefgy/dDswGZYGfvxnzKIM=";
   };
 }
