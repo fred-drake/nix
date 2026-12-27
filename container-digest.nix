@@ -1,4 +1,6 @@
-{pkgs ? import <nixpkgs> {}}: let
+{
+  pkgs ? import <nixpkgs> {},
+}: let
   repos-src = import ./apps/fetcher/repos-src.nix {inherit pkgs;};
 in
   pkgs.buildGoModule {

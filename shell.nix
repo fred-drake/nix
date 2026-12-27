@@ -1,4 +1,6 @@
-{pkgs ? import <nixpkgs> {}}: let
+{
+  pkgs ? import <nixpkgs> {},
+}: let
   container-digest = pkgs.callPackage ./container-digest.nix {};
   npm-refresh = pkgs.callPackage ./npm-refresh.nix {};
 

@@ -3,7 +3,9 @@
 #
 # containerDiskUUID is optional: when set, /var/lib/containers is mounted from a
 # dedicated disk.
-{containerDiskUUID ? null}: {lib, ...}: {
+{
+  containerDiskUUID ? null,
+}: {lib, ...}: {
   imports = [
     ./podman-server.nix
     ./nginx-acme-proxy.nix
