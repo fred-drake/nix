@@ -3,9 +3,9 @@
 # To update packages, run: npm-refresh packages.toml > npm-packages.nix
 {
   "agent-browser" = {
-    "version" = "0.45.0";
-    "url" = "https://registry.npmjs.org/agent-browser/-/agent-browser-0.45.0.tgz";
-    "url-hash" = "sha256-gdw0F1KJG35HwMWCJqns/lYwZsXmn+0WKPHgG8m3icE=";
+    "version" = "0.45.1";
+    "url" = "https://registry.npmjs.org/agent-browser/-/agent-browser-0.45.1.tgz";
+    "url-hash" = "sha256-pTJC/KyXCep5VybaFNYiotzdEaeqfIJ0nOFlEc5DBSY=";
   };
   "ccstatusline" = {
     "version" = "2.2.34";
@@ -13,9 +13,9 @@
     "url-hash" = "sha256-QFLRn4cDd34K01TxejG6dGa4j8ub8smSllqn401f34E=";
   };
   "codex-acp" = {
-    "version" = "2.13.0";
-    "url" = "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.13.0.tgz";
-    "url-hash" = "sha256-5aeNicBJcI6NOKoSHk29rzDxLoyqCrhcZcwxwa2rbZg=";
+    "version" = "2.18.0";
+    "url" = "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.18.0.tgz";
+    "url-hash" = "sha256-9I+xlcUJ3f8+n4gUcLuWOY+d7PRJqHywL5JWcRCs6xM=";
   };
   "mermaid-cli" = {
     "version" = "0.2.4";

@@ -8,10 +8,41 @@
   inherit (inputs) darwin home-manager nix-homebrew secrets sops-nix;
 
   # Homebrew tap wiring — shared across all Darwin hosts
-  homebrewModule = {config, ...}: {
+  homebrewModule = {
+    config,
+    pkgs,
+    ...
+  }: let
+    # WORKAROUND(nix-homebrew): Homebrew's offline Sigstore bottle attestation
+    # verifier (CVE-2026-33210) requires json >= 2.19.2 (for allow_duplicate_key:
+    # false). Upstream portable Ruby 4.0.10 bundles json 3.1.0, whereas
+    # nix-homebrew replaces it with nixpkgs' vanilla ruby_4_0 (json 2.18.3) and
+    # only injects fiddle into vendor/bundle/bundler/setup.rb. Build the json gem
+    # pinned in brew-src's Gemfile.lock against pkgs.ruby_4_0 and unshift it in
+    # bundler/setup.rb so full bottle attestation verification stays enabled.
+    # Remove once nixpkgs' ruby_4_0 ships json >= 2.19.2 or nix-homebrew injects
+    # a patched json gem.
+    brewRuby = pkgs.ruby_4_0;
+    brewJsonGem = pkgs.buildRubyGem {
+      ruby = brewRuby;
+      gemName = "json";
+      version = "3.3.2";
+      type = "gem";
+      source = {
+        remotes = ["https://rubygems.org"];
+        sha256 = "c0bb984ea82012f44b89384d10769b0898030c1068acc5f1cd1b4f2d7ff17759";
+      };
+    };
+    brewSrc = pkgs.runCommandLocal "brew-src" {} ''
+      cp -r "${inputs.nix-homebrew.inputs.brew-src}" "$out"
+      bundler_setup_rb="$out/Library/Homebrew/vendor/bundle/bundler/setup.rb"
+      chmod u+w "$out/Library/Homebrew/vendor/bundle/bundler" "$bundler_setup_rb"
+      printf '$:.unshift "%s"\n' "${brewJsonGem}/${brewRuby.gemPath}/gems/json-${brewJsonGem.version}/lib" >> "$bundler_setup_rb"
+    '';
+  in {
     nix-homebrew = {
       enable = true;
-      package = inputs.nix-homebrew.inputs.brew-src;
+      package = brewSrc;
       enableRosetta = true;
       user = config.my.username;
       taps = {

@@ -3,8 +3,8 @@
 ####################################
 {pkgs, ...}: {
   "claude-plugins-official-src" = builtins.fetchTarball {
-    url = "https://github.com/anthropics/claude-plugins-official/archive/669039194fe272fe458c3c112cb6441b6dcc25a2.tar.gz";
-    sha256 = "1m24s8j6m9fs3nw5x6ffds236p638dwdflzri8m0iq6n10pckqdl";
+    url = "https://github.com/anthropics/claude-plugins-official/archive/c9308d8f85c0dd11919e9c9620743e5246980241.tar.gz";
+    sha256 = "0migzs4zmfk4qw2zrha6jvc2j20ikbnvq0n9xias22aa0qhb26si";
   };
   "cc-marketplace-src" = pkgs.fetchFromGitHub {
     owner = "samber";
@@ -21,8 +21,8 @@
   "superpowers-src" = pkgs.fetchFromGitHub {
     owner = "obra";
     repo = "superpowers";
-    rev = "22f0b463e7a5e579904dd6211a520321035526f7";
-    hash = "sha256-rP5YsyGuPd9YSW/Fj3aukrq1bLuV+nwwQMK4JaZQgkI=";
+    rev = "522986dabe61efd8bee711a6ffe30df679cf6195";
+    hash = "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=";
   };
   "karpathy-skills-src" = pkgs.fetchFromGitHub {
     owner = "multica-ai";
@@ -33,44 +33,44 @@
   "agent-rules-skill-src" = pkgs.fetchFromGitHub {
     owner = "netresearch";
     repo = "agent-rules-skill";
-    rev = "9eb99dbfc24443f53138537ca57417e76e803c32";
-    hash = "sha256-K9YKt+filoz8/5gRW+nVpSBxiWuDmZdJgeNkCATXLBw=";
+    rev = "7e80f0d1e6c31f08870428d10d6f3e9059e37a5c";
+    hash = "sha256-SMaVdPAiJNDnPwENKv9vwr6MhCv/ThbJUm1Vt0TwUJo=";
   };
   "anthropic-skills-src" = pkgs.fetchFromGitHub {
     owner = "anthropics";
     repo = "skills";
-    rev = "c82f95bc9d46711013adb11f692bcd915f559ce0";
-    hash = "sha256-nRGOpLtU+chTbXIm5j9nKTLWFhGz4I16NF3f0GAZibU=";
+    rev = "719bc4d770751e89b8937629f83a2f87bcdef070";
+    hash = "sha256-xpSuQcB2C81rJ4PZmTVooP7ZImtxVAbYtRzOsiNC2/I=";
   };
   "apollo-skills-src" = pkgs.fetchFromGitHub {
     owner = "apollographql";
     repo = "skills";
-    rev = "02e1fc572a830921a7109d34b566289d05117389";
-    hash = "sha256-2z8lBRxZJTFLw9KTBI6CPT8cb5E4n//n4Fhh1LOTsyw=";
+    rev = "7bb6475737811c4e20d6cee177d582b091ad44e0";
+    hash = "sha256-VCE437s8g6/iilzAhYLsCCcQFtSBmlky80XmcN8pJro=";
   };
   "vercel-agent-skills-src" = pkgs.fetchFromGitHub {
     owner = "vercel-labs";
     repo = "agent-skills";
-    rev = "5a37a6329fbad3666c3207392a6a7c0110e92efb";
-    hash = "sha256-gGacyJJnu1wf2y1CKGVjIyVbTOBnkly2ouYQSbgPb0E=";
+    rev = "18e8440f8e9eebe072fe1617bf19af957e942a97";
+    hash = "sha256-Rb5i3wzD1HGmRdugEaF2CumdKrvGhL836EwHmWmFawQ=";
   };
   "trailofbits-skills-src" = pkgs.fetchFromGitHub {
     owner = "trailofbits";
     repo = "skills";
-    rev = "149d7b21f4067765b82e67029730b42d228ef4b4";
-    hash = "sha256-8NBnk9sFW1IMkd+qmTvLKweh3CkeJaALEZBLs3GaxlM=";
+    rev = "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5";
+    hash = "sha256-ew/kU7S/xbXe/7GNb1caiPRzaKhKahKYVgowDgnuzZI=";
   };
   "remotion-skills-src" = pkgs.fetchFromGitHub {
     owner = "remotion-dev";
     repo = "skills";
-    rev = "10b5cd071dbddba63e0cf14f651a0dea529eae53";
-    hash = "sha256-E6qVV9DGhA611BlScuJsJPWVyg3rz45nZGm7Nql3FoE=";
+    rev = "2d814248b8204fd4ee081ec67a8d334f020a3b88";
+    hash = "sha256-wZg9eFbwty6EHX3xzcmNnPocFCG93lLeBXi7D2Z/l54=";
   };
   "marketing-skills-src" = pkgs.fetchFromGitHub {
     owner = "coreyhaines31";
     repo = "marketingskills";
-    rev = "7f27586ad939437a79600c5643278073cdbc089d";
-    hash = "sha256-LWmET2pbw2mx7tQhuAkNlH5OUlfcUpSzpqtl3a5IW7Y=";
+    rev = "52e78c716af775e50b80f72025413872aa0b09b5";
+    hash = "sha256-BRvCSVklxa6rcq8IwlAZpbAPdPUCBP292KlNfepitaU=";
   };
   "variate-src" = pkgs.fetchFromGitHub {
     owner = "Nutlope";
@@ -87,7 +87,7 @@
   "matt-pocock-skills-src" = pkgs.fetchFromGitHub {
     owner = "mattpocock";
     repo = "skills";
-    rev = "f72828b1963140a33111a18bb3c4c64ebac305bc";
-    hash = "sha256-tYJ765Nncko2rgfh5UR1+mOMZTC1VCZCXsMXNBxJTk4=";
+    rev = "688f28b1fffc493a91d0d92f4a41ec1a8a853194";
+    hash = "sha256-UxnLdzz4tYBNmHkEO561veiUpxpR4iMlgHQL5dLLuTw=";
   };
 }

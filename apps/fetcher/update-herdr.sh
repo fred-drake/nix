@@ -56,7 +56,10 @@ EOF
 
 build_expr='let
   flake = builtins.getFlake (toString ./.);
-  pkgs = import flake.inputs.nixpkgs { system = builtins.currentSystem; };
+  pkgs = (import ./lib/mkPkgs.nix {
+    inherit (flake) inputs;
+    system = builtins.currentSystem;
+  }).pkgs;
 in
   pkgs.callPackage ./apps/herder.nix {}'
 

@@ -17,7 +17,7 @@ in
     '';
 
     # Updated with the generated lockfile by update-codex-acp.sh.
-    npmDepsHash = "sha256-djcP9w8ubQmsys7svjjwgpujGiC/LFnNfAD4QJ10WvM=";
+    npmDepsHash = "sha256-b3FTd0/Gg+fw0rFx7nTkrMbQfRtKu6q4Y1hTG8S0K6Q=";
 
     dontNpmBuild = true;
     nativeBuildInputs = [makeWrapper];

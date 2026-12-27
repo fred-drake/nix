@@ -5,8 +5,8 @@
   "outline-nvim-src" = pkgs.fetchFromGitHub {
     owner = "hedyhli";
     repo = "outline.nvim";
-    rev = "6f95d46ff1d128fd4e6ec77f660caec6ad40a122";
-    hash = "sha256-o4dMbOiqdfcFcNdsWkAkHJTj5/dHh4wRX7FKALmJvQE=";
+    rev = "3d99c3b371f2f833d9a46a312b78408e1edeb0c1";
+    hash = "sha256-U0/uxh9dx6bsSRoMd3VcOM73WKjCWgiCqbwu++Ggnc0=";
   };
   "container-digest-src" = pkgs.fetchFromGitHub {
     owner = "fred-drake";
@@ -23,14 +23,14 @@
   "autopair-fish-src" = pkgs.fetchFromGitHub {
     owner = "jorgebucaran";
     repo = "autopair.fish";
-    rev = "4d1752ff5b39819ab58d7337c69220342e9de0e2";
-    hash = "sha256-qt3t1iKRRNuiLWiVoiAYOu+9E7jsyECyIqZJ/oRIT1A=";
+    rev = "df53f480a38e3c481abe86b5112ab90067bea376";
+    hash = "sha256-0AfTMlmwwkPzI6uOAhfrdo5tW1Ff3ClT5riZiFy3T6E=";
   };
   "fzf-fish-src" = pkgs.fetchFromGitHub {
     owner = "PatrickF1";
     repo = "fzf.fish";
-    rev = "6a6136998879dcc1f29a405dfdd6b92c5f229c39";
-    hash = "sha256-ql8UncXGwOIpyC49w1bCRfynRB02u7s1a1rOWTfKcTk=";
+    rev = "02779f4d9f6df4c10691b94ea780de2df3f43394";
+    hash = "sha256-0EznefMQ3UWHvBmg7tpoBdCjp908Qss7d2Yg1AxFWrg=";
   };
   "fish-abbreviation-tips-src" = pkgs.fetchFromGitHub {
     owner = "gazorby";
@@ -52,8 +52,8 @@
   "vicinae-src" = pkgs.fetchFromGitHub {
     owner = "vicinaehq";
     repo = "vicinae";
-    rev = "ff0a1db48bb809abc696432a4f052da7a1a8ddb7";
-    hash = "sha256-m3Bi+rk2IS0zSBxDXeLNTumaYJKDU7aPNL3ab3TPiWc=";
+    rev = "fb4934cdb1c563474922fd84aa406a8da1ac27dc";
+    hash = "sha256-nTI9U0DPHthUwVdtFQdreR8saDO5zpzMKbVkN/ITPyk=";
   };
   "spotifatius-src" = pkgs.fetchFromGitHub {
     owner = "AndreasBackx";
@@ -82,7 +82,7 @@
   "ha-vivint-src" = pkgs.fetchFromGitHub {
     owner = "natekspencer";
     repo = "ha-vivint";
-    rev = "35aacbade2ef5dc92143475e3a828642d6c9e6ba";
-    hash = "sha256-6lkbDiY3xl95jQHrerz87tefgy/dDswGZYGfvxnzKIM=";
+    rev = "f3622379fc05abc1b8e20fd2ff19d2f510545869";
+    hash = "sha256-8OEE0o1hJOoRrx5MMUY/mJK6buBIIA+5lAwqny9rIE8=";
   };
 }
