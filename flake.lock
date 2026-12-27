@@ -1278,11 +1278,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793473300,
-        "narHash": "sha256-D+ZEW4ZsK5WKJfpbmrnWaxrqk90P3LLy67cFwXg8sPM=",
+        "lastModified": 1798401279,
+        "narHash": "sha256-Ik+X8nfpKpNO1ub+8AD56l/j1F7ypyyIarJPh8VriyI=",
         "ref": "refs/heads/master",
-        "rev": "674e95adba240a10c892794ba025218dcca59f87",
-        "revCount": 347,
+        "rev": "98f7ec85cbd0842128c0ba55dc9e482666f20883",
+        "revCount": 348,
         "type": "git",
         "url": "ssh://git@github.com/fred-drake/nix-secrets.git"
       },
